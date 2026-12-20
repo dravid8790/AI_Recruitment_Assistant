@@ -135,3 +135,7 @@ Student Code: **DAS016486**
 Blog: https://www.freeinternships.in/blog/
 
 Before submission, create your own public GitHub repository, push the source code and README, record a demo showing the workflows, and add your actual GitHub and YouTube URLs to your blog submission. Do not submit the sample email addresses as real candidate information.
+=======
+# AI_Recruitment_Assistant
+An AI-powered Recruitment Assistant that automates resume parsing, skill extraction, job description analysis, and candidate matching. It ranks candidates based on skills and experience, supports shortlisting, interview scheduling, and provides recruitment analytics through a user-friendly web interface.
+>>>>>>> 7e63fb9d68dc740141eba52ba50092b5cd38e346
