@@ -1,0 +1,7 @@
+{
+  "AI/ML Engineer": {"required_skills": ["Python", "Machine Learning", "Deep Learning", "TensorFlow"], "preferred_skills": ["PyTorch", "NLP", "Computer Vision", "AWS"], "min_experience": 3, "description": "Build, evaluate and deploy machine learning and deep learning models."},
+  "Data Scientist": {"required_skills": ["Python", "Data Science", "Pandas", "Scikit-learn"], "preferred_skills": ["SQL", "Statistics", "Power BI", "Machine Learning"], "min_experience": 2, "description": "Analyze datasets, develop predictive models and communicate insights."},
+  "Python Developer": {"required_skills": ["Python", "SQL", "Flask", "REST API"], "preferred_skills": ["Django", "Docker", "Git", "AWS"], "min_experience": 1, "description": "Develop and maintain Python applications and APIs."},
+  "Full Stack Developer": {"required_skills": ["JavaScript", "React", "Node.js", "MongoDB"], "preferred_skills": ["HTML", "CSS", "Bootstrap", "AWS"], "min_experience": 2, "description": "Build frontend and backend web application features."},
+  "DevOps Engineer": {"required_skills": ["AWS", "Docker", "Kubernetes", "Linux"], "preferred_skills": ["Jenkins", "Terraform", "Python", "Git"], "min_experience": 3, "description": "Maintain cloud infrastructure and automated CI/CD workflows."}
+}
